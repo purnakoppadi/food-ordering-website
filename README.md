@@ -67,7 +67,7 @@ Backend runs on: http://localhost:5000
 cd frontend
 npm run dev
 ```
-Frontend runs on: http://localhost:5173
+Frontend runs on: https://food-ordering-website-psi-opal.vercel.app/
 
 ## Default Admin Login
 - **Email:** admin@foodie.com
