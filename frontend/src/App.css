@@ -1,0 +1,18 @@
+/* =============================================
+   📁 App.css — App-level styles
+   =============================================
+   Styles specific to the App layout.
+   Page-specific styles go in their own CSS files.
+   ============================================= */
+
+/* Ensure the app takes full viewport height */
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Main content area pushes footer down */
+main {
+  flex: 1;
+}
